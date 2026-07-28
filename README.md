@@ -1,2 +1,32 @@
-# Credit-Card-Fraud-Detection-
-Credit Card Fraud Detection is a machine learning project developed using Python that detects fraudulent credit card transactions. It preprocesses transaction data, trains a Random Forest classifier, and predicts whether a transaction is genuine or fraudulent, helping improve security and reduce financial losses.
+# Credit Card Fraud Detection
+
+## Overview
+This project detects fraudulent credit card transactions using the Random Forest Machine Learning algorithm.
+
+## Features
+- Data preprocessing
+- Feature scaling
+- Train/Test split
+- Random Forest Classifier
+- Accuracy evaluation
+- Confusion Matrix
+- Classification Report
+
+## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+
+## Dataset
+creditcard.csv
+
+## Run
+
+Install requirements
+
+pip install -r requirements.txt
+
+Run
+
+python fraud.py
